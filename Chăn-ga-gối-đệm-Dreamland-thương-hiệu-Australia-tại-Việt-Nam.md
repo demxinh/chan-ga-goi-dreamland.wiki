@@ -23,6 +23,8 @@ Một đặc tính nữa của các sản phẩm chăn ga gối Dreamland đư�
 
 Không chỉ vậy chúng tôi thường xuyên có các chương trình khuyến mại  hàng tháng, tri ân khách hàng, mừng xinh nhật cửa hàng,... Với các chương trình này khi mua sản phẩm tại toàn bộ hệ thống cửa hàng của Đệm Xinh trên toàn quốc bạn sẽ nhận được giảm giá các sản phẩm của Dreamland lên đến 50%, một mức giá không thể rẻ hơn đối với một sản phẩm chăn ga gối đệm chính hãng.
 
+Xem thêm: [Trải nghiệm cùng sản phẩm chăn ga gối Dreamland chính hãng](https://github.com/demxinh/chan-ga-goi-dreamland/wiki/Tr%E1%BA%A3i-nghi%E1%BB%87m-c%C3%B9ng-s%E1%BA%A3n-ph%E1%BA%A9m-ch%C4%83n-ga-g%E1%BB%91i-Dreamland-ch%C3%ADnh-h%C3%A3ng)
+
 Ngoài ra với tính chất là đại lý cấp 1 nên bạn sẽ được bảo đảm 100% là mua hàng chính hãng, đổi trả sản phẩm trong vòng 15 ngày(*), giao hàng miễn phí trong bán kính 30km.
 
 Nếu có bất kỳ câu hỏi hay thắc mắc gì về sản phẩm chăn ga gối đệm Dreamland bạn có thể gọi đến tổng đài tư vấn miễn phí 1800 1051 chúng tôi sẽ giúp đỡ bạn lựa chọn sản phẩm tốt nhất.
